@@ -4,9 +4,9 @@ title: "Meetup - Open Weight AI Models by Practitioners for Real Business Tasks 
 description: "Welcome back to our meetup in October. The date is right before the F1 weekend. (If this is your first time coming to the venue, please scroll down to the…"
 venue: "Singapore River, Singapore (address shared after registering)"
 venueAddress: ""
-startDate: "2026-12-01"
+startDate: "2027-01-19"
 startTime: "18:00"
-endDate: "2026-12-01"
+endDate: "2027-01-19"
 endTime: "20:00"
 heroImage: "8c8460ca-daed-4baf-896f-cfffe31a1855.jpg"
 tags: ["AI", "Crypto"]
