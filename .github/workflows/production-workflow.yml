@@ -5,6 +5,17 @@ on:
   # - push to main
   push:
     branches: [main]
+    # Only changes that affect the built site (not cli/, docs/, scripts/ or other workflows)
+    paths:
+      - "src/**"
+      - "public/**"
+      - "astro.config.mjs"
+      - "tsconfig.json"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/production-workflow.yml"
+      - ".github/workflows/build-template.yml"
+      - ".github/workflows/deploy-template.yml"
 
 jobs:
   ##########################################
