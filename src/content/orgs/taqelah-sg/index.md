@@ -7,6 +7,7 @@ logoImage: ./taqelah logo.jpeg
 tags: ["singapore", "quality assurance", "qa", "quality engineering", "sdet", "test automation"]
 # (Optional) Links ----------------------------------
 website: https://luma.com/taqelah
+luma: https://luma.com/taqelah
 twitter: https://x.com/taqelahsg
 facebook: https://www.facebook.com/groups/148322462547482/
 instagram: taqelah

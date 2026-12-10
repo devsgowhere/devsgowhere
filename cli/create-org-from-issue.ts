@@ -52,7 +52,7 @@ async function main() {
     orgId: result.org.org,
     title: result.org.title,
     // a Meetup group or Luma calendar means daily discovery will add its events
-    listsEvents: !!(result.org.meetup || /\/\/(www\.)?(luma\.com|lu\.ma)\//.test(result.org.website ?? "")),
+    listsEvents: !!(result.org.meetup || result.org.luma),
   }
 }
 

@@ -1,6 +1,6 @@
 name: (Scheduled) Event Discovery
 
-# Checks every org's Meetup group / Luma calendar (from the `meetup` and `website` fields of
+# Checks every org's Meetup group / Luma calendar (from the `meetup` and `luma` fields of
 # src/content/orgs/<org>/index.md) for upcoming events not yet in src/content/events, scrapes them,
 # and opens (or refreshes) a single PR on a fixed branch. Each platform (Luma, Meetup.com, others) is discovered
 # by its own job, so one failing or slow platform doesn't hold up the others; a publish job then combines their

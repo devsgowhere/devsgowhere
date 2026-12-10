@@ -37,10 +37,11 @@ describe("classifyLinks", () => {
     expect(invalid).toEqual([])
   })
 
-  test("a Luma calendar is the website, ahead of the org's own site", () => {
+  test("a Luma calendar goes in `luma`, separate from the org's own site", () => {
     const { links, extra } = classifyLinks("https://rust.sg\nhttps://luma.com/rust-sg")
-    expect(links.website).toBe("https://luma.com/rust-sg")
-    expect(extra).toEqual(["https://rust.sg/"])
+    expect(links.luma).toBe("https://luma.com/rust-sg")
+    expect(links.website).toBe("https://rust.sg/")
+    expect(extra).toEqual([])
   })
 
   test("the first of a kind wins, and later ones are extras", () => {

@@ -17,6 +17,7 @@ tags: ["coding", "singapore"]
 # github: <url>
 # telegram: <url>
 # meetup: <url>
+# luma: <calendar url>  # (Optional) daily event discovery reads this
 # skipEvents: ["yoga", "dinner"]  # (Optional) daily event discovery skips events with these words in the title
 ---
 

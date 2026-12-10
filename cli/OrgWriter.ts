@@ -90,6 +90,7 @@ export class OrgWriter {
     content += orgData.github ? `github: ${orgData.github}\n` : "# github: <url>\n"
     content += orgData.telegram ? `telegram: ${orgData.telegram}\n` : "# telegram: <url>\n"
     content += orgData.meetup ? `meetup: ${orgData.meetup}\n` : "# meetup: <url>\n"
+    content += orgData.luma ? `luma: ${orgData.luma}\n` : "# luma: <calendar url>\n"
 
     // end of front matter
     content += "---\n\n"

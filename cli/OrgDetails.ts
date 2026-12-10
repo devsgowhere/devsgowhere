@@ -24,6 +24,7 @@ const MAX_DESCRIPTION = 160
 type LinkKey =
   | "website"
   | "meetup"
+  | "luma"
   | "facebook"
   | "instagram"
   | "linkedin"
@@ -38,8 +39,7 @@ type LinkKey =
 function linkKeyOf(url: URL): LinkKey | null {
   const host = url.hostname.toLowerCase().replace(/^www\./, "")
   if (host === "meetup.com") return "meetup"
-  // a Luma calendar is what daily event discovery reads from `website`
-  if (host === "luma.com" || host === "lu.ma") return "website"
+  if (host === "luma.com" || host === "lu.ma") return "luma"
   if (host === "facebook.com" || host === "fb.com") return "facebook"
   if (host === "instagram.com") return "instagram"
   if (host === "linkedin.com") return "linkedin"
@@ -89,7 +89,6 @@ export function classifyLinks(text: string): { links: Links; extra: string[]; in
     }
   }
 
-  // the org's own site is the website unless a Luma calendar already is
   for (const site of ownSites) {
     if (links.website) extra.push(site)
     else links.website = site

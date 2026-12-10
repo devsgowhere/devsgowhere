@@ -61,7 +61,7 @@ function parseSkipEvents(frontmatter: string): string[] {
 }
 
 /**
- * Reads every org's `meetup` and `website` frontmatter fields and returns the ones pointing at a supported
+ * Reads every org's `meetup` and `luma` frontmatter fields and returns the ones pointing at a supported
  * platform (Meetup group or Luma calendar).
  */
 export function getOrgSources(orgsDir: string): OrgSource[] {
@@ -74,7 +74,7 @@ export function getOrgSources(orgsDir: string): OrgSource[] {
     const frontmatter = content.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? ""
     const skipEvents = parseSkipEvents(frontmatter)
     const seen = new Set<string>()
-    for (const field of ["meetup", "website"]) {
+    for (const field of ["meetup", "luma"]) {
       const value = frontmatter.match(new RegExp(`^${field}:\\s*["']?([^"'\\s]+)`, "m"))?.[1]
       const source = value ? toOrgSource(orgId, value) : null
       if (source && !seen.has(source.url)) {

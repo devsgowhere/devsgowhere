@@ -7,6 +7,7 @@ logoImage: "./logo.png"
 tags: ["Artificial Intelligence", "Machine Learning", "Deep Learning", "AI Research", "AI Development", "AI Community", "Tech Community", "AI Events", "AI Workshops", "AI Networking"]
 # (Optional) Links ----------------------------------
 website: https://lu.ma/lorong-ai
+luma: https://lu.ma/lorong-ai
 # twitter: <url>
 # facebook: <url>
 # instagram: <handle_without_@>
