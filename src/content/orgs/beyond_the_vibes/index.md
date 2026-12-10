@@ -7,6 +7,7 @@ logoImage: "./logo.jpg"
 tags: ["AI", "Artificial Intelligence", "Tech", "Builders", "Meetup", "Singapore"]
 # (Optional) Links ----------------------------------
 website: https://luma.com/btv
+luma: https://luma.com/btv
 # twitter: <url>
 # facebook: <url>
 instagram: beyondthevibes.community

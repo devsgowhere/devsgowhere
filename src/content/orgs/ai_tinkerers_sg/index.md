@@ -7,6 +7,7 @@ tags: ["ai", "singapore"]
 
 # links
 website: https://luma.com/ai-tinkerers-sg
+luma: https://luma.com/ai-tinkerers-sg
 ---
 
 We are a chapter of the AI Tinkerers global community, based in Singapore.

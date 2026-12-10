@@ -7,6 +7,7 @@ logoImage: "logo.png"
 tags: ["AI"]
 # (Optional) Links ----------------------------------
 website: https://luma.com/aaif-singapore
+luma: https://luma.com/aaif-singapore
 # twitter: <url>
 # facebook: <url>
 # instagram: <handle_without_@>

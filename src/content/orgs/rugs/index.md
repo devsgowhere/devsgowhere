@@ -7,6 +7,7 @@ logoImage: "./logo.png"
 tags: ["R Community", "Singapore", "Data Science"]
 # (Optional) Links ----------------------------------
 website: https://luma.com/rugs
+luma: https://luma.com/rugs
 ---
 
 ## About R User Group Singapore (RUGS)

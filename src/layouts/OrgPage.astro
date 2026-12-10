@@ -100,6 +100,7 @@ const { title, description, heroImage, logoImage, upcomingEvents, pastEvents } =
                 [
                   "website",
                   "meetup",
+                  "luma",
                   "telegram",
                   "discord",
                   "twitter",
@@ -111,6 +112,8 @@ const { title, description, heroImage, logoImage, upcomingEvents, pastEvents } =
                   "github",
                 ]
                   .filter((link) => {
+                    // a website that is just the Luma calendar would repeat the Luma link
+                    if (link === "website" && Astro.props.website === Astro.props.luma) return false;
                     return Astro.props[link] !== undefined;
                   })
                   .map((link) => {
@@ -119,7 +122,9 @@ const { title, description, heroImage, logoImage, upcomingEvents, pastEvents } =
                     let linkText = link;
                     let capitalise = true;
 
-                    if (link === "website") {
+                    if (link === "luma") {
+                      icon = "fa fa-calendar-days";
+                    } else if (link === "website") {
                       icon = "fa fa-globe";
                       linkText = Astro.props[link] || "website";
                       capitalise = false;

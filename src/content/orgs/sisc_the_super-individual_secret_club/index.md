@@ -7,6 +7,7 @@ logoImage: "../../../../public/org-placeholder.png"
 tags: ["AI", "Future of Work", "Founders", "Startups", "Networking"]
 # (Optional) Links ----------------------------------
 website: https://luma.com/user/usr-ewcHsHyTb7ItvGR
+luma: https://luma.com/user/usr-ewcHsHyTb7ItvGR
 twitter: https://x.com/SISC_Super
 # facebook: <url>
 # instagram: <handle_without_@>

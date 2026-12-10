@@ -56,6 +56,7 @@ const orgs = defineCollection({
       github: z.string().url().optional().nullable(),
       telegram: z.string().url().optional().nullable(),
       meetup: z.string().url().optional().nullable(),
+      luma: z.string().url().optional().nullable(), // Luma calendar, read by event discovery
       // event discovery leaves out events whose title contains any of these words
       skipEvents: z.array(z.string()).optional(),
     }),

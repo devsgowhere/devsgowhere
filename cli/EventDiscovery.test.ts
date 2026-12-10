@@ -166,17 +166,17 @@ describe("content readers", () => {
     "orgs/aws/index.md",
     '---\ntitle: "AWS"\nwebsite: https://aws.amazon.com\nmeetup: https://www.meetup.com/aws-sg/\n---\n',
   )
-  write("orgs/lorong/index.md", '---\ntitle: "Lorong"\nwebsite: "https://lu.ma/lorong-ai"\nmeetup: ""\n---\n')
-  write("orgs/rugs/index.md", '---\r\ntitle: "RUGS"\r\nwebsite: https://luma.com/rugs\r\n---\r\n')
+  write("orgs/lorong/index.md", '---\ntitle: "Lorong"\nluma: "https://lu.ma/lorong-ai"\nmeetup: ""\n---\n')
+  write("orgs/rugs/index.md", '---\r\ntitle: "RUGS"\r\nluma: https://luma.com/rugs\r\n---\r\n')
   write(
     "orgs/sq/index.md",
-    '---\ntitle: "SQ"\nwebsite: https://luma.com/Ai-labs\nskipEvents: ["yoga", "Dinner"]\n---\n',
+    '---\ntitle: "SQ"\nluma: https://luma.com/Ai-labs\nskipEvents: ["yoga", "Dinner"]\n---\n',
   )
   write("orgs/none/index.md", '---\ntitle: "None"\nwebsite: https://example.com\n---\n')
   write("events/aws/20261028-x/index.md", '---\nrsvpButtonUrl: "https://www.meetup.com/aws-sg/events/1/"\n---\n')
   write("events/lorong/20261021-y/index.md", "---\nrsvpButtonUrl: https://lu.ma/sg-event\n---\n")
 
-  test("getOrgSources reads meetup and website fields", () => {
+  test("getOrgSources reads meetup and luma fields", () => {
     expect(getOrgSources(path.join(tmp, "orgs"))).toEqual([
       { orgId: "aws", platform: "meetup", url: "https://www.meetup.com/aws-sg/events/" },
       { orgId: "lorong", platform: "luma", url: "https://luma.com/lorong-ai" },

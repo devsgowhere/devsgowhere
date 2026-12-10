@@ -7,6 +7,7 @@ tags: ["devops", "singapore"]
 
 # links
 website: https://luma.com/devops-singapore
+luma: https://luma.com/devops-singapore
 twitter: https://x.com/devopsdaysSG
 linkedin: https://www.linkedin.com/company/devopsdays-singapore
 youtube: https://www.youtube.com/@DevOpsDaysSingapore

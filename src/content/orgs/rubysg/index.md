@@ -7,6 +7,7 @@ logoImage: "rubysg-cover.jpg"
 tags: ["ruby", "rails", "programming", "singapore"]
 # (Optional) Links ----------------------------------
 website: https://luma.com/rubysg
+luma: https://luma.com/rubysg
 # twitter: <url>
 # facebook: <url>
 # instagram: <handle_without_@>

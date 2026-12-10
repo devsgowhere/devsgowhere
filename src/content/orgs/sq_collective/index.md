@@ -7,6 +7,7 @@ tags: ["ai", "startups", "singapore"]
 
 # links
 website: https://luma.com/Ai-labs
+luma: https://luma.com/Ai-labs
 instagram: sq_collective
 linkedin: https://www.linkedin.com/company/sq-collective
 

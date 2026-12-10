@@ -37,6 +37,7 @@ export interface OrgData {
   github?: string
   telegram?: string
   meetup?: string
+  luma?: string
 }
 
 export type ScrapedOrgData = Partial<Omit<OrgData, "org">>
