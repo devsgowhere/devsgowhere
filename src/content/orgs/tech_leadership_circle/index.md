@@ -5,6 +5,7 @@ heroImage: "./headerimage.jpg"
 logoImage: "./tlc_logo.png"
 tags: ["coding", "singapore", "tech lead", "leadership"]
 website: https://linktr.ee/techleadershipcircle
+luma: https://luma.com/techleadershipcircle
 facebook: https://www.facebook.com/groups/techleadershipcircle
 linkedin: https://www.linkedin.com/groups/14211420/
 telegram: https://t.me/+U-1DYU_vvrk4YWRl
