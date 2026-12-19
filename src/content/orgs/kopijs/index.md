@@ -7,6 +7,7 @@ logoImage: ./kopijs_logo.jpg
 tags: ["coffee", "singapore"]
 # (Optional) Links ----------------------------------
 website: https://kopijs.org/
+luma: https://luma.com/kopijs
 twitter: https://x.com/kopi_js
 # facebook: <url>
 instagram: kopi_js
