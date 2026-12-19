@@ -19,5 +19,5 @@ rsvpButtonText: "Register"
 - Three divisions judged separately: Primary (7–12), Secondary (13–17), University (18–24, full-time students up to first-degree level).
 - Registration closes Saturday 2 January 2027; projects are due Saturday 9 January 2027, 23:59 SGT.
 - Demo Weekend in Singapore: Sunday 31 January 2027 (the finals, then the showcase and awards). Finalist teams based outside Singapore can present online.
-- S$35,550 in prizes. S$68 per student, with fee-waiver places for students who need financial support. No coding needed; any AI tool is allowed.
+- Up to 20 prizes across the three divisions, S$35,550 in all (total prize value); the organiser decides the form of each prize. S$68 per student, with fee-waiver places for students who need financial support. No coding needed; any AI tool is allowed.
 - Exact times and venue to be confirmed; registration at https://yai.sg/register/?utm_source=list-devsgowhere&utm_medium=listing
