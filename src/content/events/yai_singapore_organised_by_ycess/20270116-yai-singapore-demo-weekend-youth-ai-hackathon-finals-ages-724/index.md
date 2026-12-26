@@ -17,6 +17,7 @@ rsvpButtonText: "Register"
 - Teams of 1–4 build an AI project online in one of four quests: AI Art; AI Robotics & Smart Devices; AI for Good; AI Agents.
 - Three divisions judged separately: Primary (7–12), Secondary (13–17), University (18–24, full-time students up to first-degree level).
 - Registration closes Saturday 2 January 2027; projects are due Saturday 9 January 2027, 23:59 SGT.
+- Already registered? Projects are due Sat 9 Jan 2027, 23:59 SGT. The submission form is at https://tally.so/r/aO4D2W: type your team code into it.
 - Demo Weekend in Singapore: Sat 30 – Sun 31 Jan 2027 (the finals and the showcase and awards). Finalist teams based outside Singapore can present online.
 - Up to 20 prizes across the three divisions, S$35,550 in all (total prize value); the organiser decides the form of each prize. S$68 per student, with fee-waiver places for students who need financial support. No coding needed; any AI tool is allowed.
 - Exact times and venue to be confirmed; registration at https://yai.sg/register/?utm_source=list-devsgowhere&utm_medium=listing
